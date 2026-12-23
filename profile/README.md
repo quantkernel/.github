@@ -7,12 +7,10 @@ The organization is at an early stage, so this page separates what exists today 
 
 ### Available now
 
-These projects are developed in their author's account.
-
 | Project | Domain | What it is | Status | License |
 | :--- | :--- | :--- | :--- | :--- |
-| **[`ismet`](https://github.com/shreejitverma/ismet)** | Market data and order safety | Typed, async Python interface to market data, trading calendars, reference data, and orders, with pre-trade risk checks, a kill switch, and reconciliation | Alpha. Never used with a real broker's order entry | MIT |
-| **[`trishul`](https://github.com/shreejitverma/trishul-ultra-hft-project)** | Market microstructure | C++20 ITCH 5.0 decoder, L2 limit order book, matching engine simulator, and pre-trade risk checks, with Verilog RTL for the same path | Research. Synthetic data and a simulated FPGA driver | None yet |
+| **[`ismet`](https://github.com/quantkernel/ismet)** | Market data and order safety | Typed, async Python interface to market data, trading calendars, reference data, and orders, with pre-trade risk checks, a kill switch, and reconciliation | Alpha. Never used with a real broker's order entry | MIT |
+| **[`trishul`](https://github.com/shreejitverma/trishul-ultra-hft-project)** | Market microstructure | C++20 decoder for a subset of ITCH 5.0-style messages, L2 limit order book, matching engine simulator, and pre-trade risk checks, with prototype Verilog RTL for decoding, top-of-book, strategy, risk, and order encoding | Research. Synthetic data and a simulated FPGA driver | None yet |
 
 ### Planned
 
